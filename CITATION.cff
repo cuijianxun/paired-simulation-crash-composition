@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or its derived data, please cite the accompanying manuscript."
+title: "Paired simulation of crash composition under automated-driving interventions"
+type: software
+authors:
+  - family-names: "Cui"
+    given-names: "Jianxun"
+    email: "cuijianxun@hit.edu.cn"
+repository-code: "https://github.com/cuijianxun/paired-simulation-crash-composition"
+version: "1.0.0"
+date-released: "2026-08-10"
+license: "LicenseRef-All-Rights-Reserved"
+keywords:
+  - automated driving
+  - accident prevention
+  - safety simulation
+  - principal stratification
+  - injury risk

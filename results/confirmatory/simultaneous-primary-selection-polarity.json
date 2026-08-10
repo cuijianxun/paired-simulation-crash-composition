@@ -1,0 +1,107 @@
+{
+  "artifact_type": "simultaneous_primary_selection_polarity",
+  "entries": [
+    {
+      "arm": "ttc-0.60",
+      "contrast_id": "crossing-ttc",
+      "injury_mapping": "mcmurry",
+      "polarity": "positive",
+      "selection_shift": 0.006446741884954761,
+      "simultaneous_interval": {
+        "lower": 0.0043590661097603215,
+        "per_interval_coverage": 0.9875,
+        "upper": 0.008860708405258476
+      }
+    },
+    {
+      "arm": "stop-a16",
+      "contrast_id": "crossing-stopping",
+      "injury_mapping": "mcmurry",
+      "polarity": "negative",
+      "selection_shift": -0.015926508213554257,
+      "simultaneous_interval": {
+        "lower": -0.020557897401710035,
+        "per_interval_coverage": 0.9875,
+        "upper": -0.011711476395248272
+      }
+    },
+    {
+      "arm": "ttc-0.55",
+      "contrast_id": "rear-end-ttc",
+      "injury_mapping": "mcmurry",
+      "polarity": "positive",
+      "selection_shift": 0.0014454083670059174,
+      "simultaneous_interval": {
+        "lower": 0.000981488466533445,
+        "per_interval_coverage": 0.9875,
+        "upper": 0.0019742416893304255
+      }
+    },
+    {
+      "arm": "ttc-0.90",
+      "contrast_id": "cut-in-v2-ttc",
+      "injury_mapping": "mcmurry",
+      "polarity": "negative",
+      "selection_shift": -0.0006058906908162629,
+      "simultaneous_interval": {
+        "lower": -0.0007382987623668644,
+        "per_interval_coverage": 0.9875,
+        "upper": -0.00048327100680338296
+      }
+    },
+    {
+      "arm": "ttc-0.60",
+      "contrast_id": "crossing-ttc",
+      "injury_mapping": "nhtsa",
+      "polarity": "positive",
+      "selection_shift": 0.00465922957894983,
+      "simultaneous_interval": {
+        "lower": 0.003165556110834574,
+        "per_interval_coverage": 0.9875,
+        "upper": 0.006390742647573373
+      }
+    },
+    {
+      "arm": "stop-a16",
+      "contrast_id": "crossing-stopping",
+      "injury_mapping": "nhtsa",
+      "polarity": "negative",
+      "selection_shift": -0.011461946862612756,
+      "simultaneous_interval": {
+        "lower": -0.014632474156722057,
+        "per_interval_coverage": 0.9875,
+        "upper": -0.008583496773981406
+      }
+    },
+    {
+      "arm": "ttc-0.55",
+      "contrast_id": "rear-end-ttc",
+      "injury_mapping": "nhtsa",
+      "polarity": "positive",
+      "selection_shift": 0.003310063187103335,
+      "simultaneous_interval": {
+        "lower": 0.002257730869791958,
+        "per_interval_coverage": 0.9875,
+        "upper": 0.004542660825811939
+      }
+    },
+    {
+      "arm": "ttc-0.90",
+      "contrast_id": "cut-in-v2-ttc",
+      "injury_mapping": "nhtsa",
+      "polarity": "negative",
+      "selection_shift": -0.0010956446281813479,
+      "simultaneous_interval": {
+        "lower": -0.0013333604497668546,
+        "per_interval_coverage": 0.9875,
+        "upper": -0.0008753854469669786
+      }
+    }
+  ],
+  "family_definition": "central arm at primary 0.05 s decision step",
+  "family_size_per_injury_mapping": 4,
+  "familywise_error_rate_per_mapping": 0.05,
+  "method": "paired percentile bootstrap with Bonferroni simultaneous coverage",
+  "primary_family_selected_after_stage14_review": true,
+  "replicates": 50000
+}

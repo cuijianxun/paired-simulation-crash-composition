@@ -1,0 +1,1237 @@
+{
+  "artifact_type": "cross_mechanism_confirmatory_synthesis_v2",
+  "conditional_attribution_identity": "net conditional shift = selection shift + mitigation shift + created-mixture shift; the last term is zero under monotonicity",
+  "confirmatory_sources": [
+    {
+      "path": "results\\confirmatory\\crossing-selection-mitigation-v1-analysis-v2.json",
+      "sha256": "3ed5e1ff05a820fa6e35177b5382384767653ae94d5c6dc45fa78e34eff3e6b0",
+      "study": "crossing"
+    },
+    {
+      "path": "results\\confirmatory\\rear-end-principal-stratum-v1-analysis.json",
+      "sha256": "c71cc35bf8b5bdb38eb1bbc81d6ebb2a27d1aa70461231ed94aaa8624ada0a2d",
+      "study": "rear-end"
+    },
+    {
+      "path": "results\\confirmatory\\cut-in-principal-stratum-v2-analysis.json",
+      "sha256": "422e2581b00e40a9953583fd9b1ae8230a4585061afd003766f9921df95c425c",
+      "study": "cut-in"
+    }
+  ],
+  "entries": [
+    {
+      "absolute_attribution_fraction": 0.1038472477163253,
+      "arm": "ttc-0.55",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "ttc-step005",
+      "conditional_attribution_error": 0.0025984956563903233,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.31397497854007905,
+      "family": "crossing-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.027620782847751556,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 268,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.025022287191361233,
+      "selection_interval_95": {
+        "lower_95": 0.0016232171873697934,
+        "upper_95": 0.003700489754441868
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0025984956563903233,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.2438973833260984,
+      "arm": "ttc-0.60",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "ttc-step005",
+      "conditional_attribution_error": 0.006446741884954754,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.24324741835988845,
+      "family": "crossing-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.032878931509290575,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 232,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.02643218962433582,
+      "selection_interval_95": {
+        "lower_95": 0.004728803283806623,
+        "upper_95": 0.008333814386454405
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.006446741884954754,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.5484717975769561,
+      "arm": "ttc-0.65",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "ttc-step005",
+      "conditional_attribution_error": 0.01488409199628555,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.16777717971683545,
+      "family": "crossing-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.04202148002980091,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 170,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.027137388033515362,
+      "selection_interval_95": {
+        "lower_95": 0.011973253818258556,
+        "upper_95": 0.018020835203985775
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.01488409199628555,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.10282800854348745,
+      "arm": "ttc-0.55",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "ttc-step005",
+      "conditional_attribution_error": 0.0019458157874651764,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.3411639032220279,
+      "family": "crossing-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.020868829225406678,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 268,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.0189230134379415,
+      "selection_interval_95": {
+        "lower_95": 0.0012155627014641302,
+        "upper_95": 0.0027485636510011092
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0019458157874651764,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.22873287320799468,
+      "arm": "ttc-0.60",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "ttc-step005",
+      "conditional_attribution_error": 0.00465922957894983,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.2583945912253707,
+      "family": "crossing-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.02502897142498974,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 232,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.02036974184603991,
+      "selection_interval_95": {
+        "lower_95": 0.0034732028293353854,
+        "upper_95": 0.005981829524302184
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.00465922957894983,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.4825945159791505,
+      "arm": "ttc-0.65",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "ttc-step005",
+      "conditional_attribution_error": 0.010234934865133289,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.17365387056732495,
+      "family": "crossing-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.03144308068164205,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 170,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.021208145816508758,
+      "selection_interval_95": {
+        "lower_95": 0.008234337901888026,
+        "upper_95": 0.012395460841215863
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.010234934865133289,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.06829969161526071,
+      "arm": "ttc-0.55",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "ttc-step010",
+      "conditional_attribution_error": 0.0015582226572581903,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.38503863432443297,
+      "family": "crossing-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.024372713036450836,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 281,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.022814490379192646,
+      "selection_interval_95": {
+        "lower_95": 0.0008565186884453485,
+        "upper_95": 0.002394308963573254
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0015582226572581903,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.16327655402474603,
+      "arm": "ttc-0.60",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "ttc-step010",
+      "conditional_attribution_error": 0.004114453844654857,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.2953267303572175,
+      "family": "crossing-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.029313747578103413,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 254,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.025199293733448556,
+      "selection_interval_95": {
+        "lower_95": 0.0028272723742531506,
+        "upper_95": 0.005503720276913341
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.004114453844654857,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.39490036215173624,
+      "arm": "ttc-0.65",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "ttc-step010",
+      "conditional_attribution_error": 0.010353219183906623,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.21374805181847767,
+      "family": "crossing-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.03657051391489628,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 199,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.02621729473098966,
+      "selection_interval_95": {
+        "lower_95": 0.008030098902113389,
+        "upper_95": 0.012858262928124564
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.010353219183906623,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.07018699090689097,
+      "arm": "ttc-0.55",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "ttc-step010",
+      "conditional_attribution_error": 0.0011866647177078103,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.4213590725471154,
+      "family": "crossing-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.01809385367644266,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 281,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.01690718895873485,
+      "selection_interval_95": {
+        "lower_95": 0.0006521918535993271,
+        "upper_95": 0.001820770142453791
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0011866647177078103,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.15799552713966325,
+      "arm": "ttc-0.60",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "ttc-step010",
+      "conditional_attribution_error": 0.0030156055679339926,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.32009579734143195,
+      "family": "crossing-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.022102257086038607,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 254,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.019086651518104614,
+      "selection_interval_95": {
+        "lower_95": 0.002115782101667219,
+        "upper_95": 0.004059595096194696
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0030156055679339926,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.36187895576462653,
+      "arm": "ttc-0.65",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "ttc-step010",
+      "conditional_attribution_error": 0.007280814665448793,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.22821878118488576,
+      "family": "crossing-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.027400289836545463,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 199,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.02011947517109667,
+      "selection_interval_95": {
+        "lower_95": 0.005611616035841541,
+        "upper_95": 0.009061512029176759
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.007280814665448793,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.7823735815237044,
+      "arm": "stop-a15",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "stop-step005",
+      "conditional_attribution_error": -0.023852204733286107,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.06111989690481214,
+      "family": "crossing-stopping-envelope",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.0066347714333080746,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 88,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.030486976166594182,
+      "selection_interval_95": {
+        "lower_95": -0.027738826370376873,
+        "upper_95": -0.020073080019962077
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.023852204733286107,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.5214713624863798,
+      "arm": "stop-a16",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "stop-step005",
+      "conditional_attribution_error": -0.015926508213554263,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.10622712978653424,
+      "family": "crossing-stopping-envelope",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.014614973753195629,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 154,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.03054148196674989,
+      "selection_interval_95": {
+        "lower_95": -0.01955389473480126,
+        "upper_95": -0.012451670068356017
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.015926508213554263,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.3292534763298862,
+      "arm": "stop-a17",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "stop-step005",
+      "conditional_attribution_error": -0.009982805211160361,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.15246979548201745,
+      "family": "crossing-stopping-envelope",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.020336708260455565,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 215,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.030319513471615926,
+      "selection_interval_95": {
+        "lower_95": -0.012796475007689375,
+        "upper_95": -0.007389692488500059
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.009982805211160361,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.7150932249679488,
+      "arm": "stop-a15",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "stop-step005",
+      "conditional_attribution_error": -0.01756629985809501,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.057378275168952754,
+      "family": "crossing-stopping-envelope",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.006998748788369719,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 88,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.024565048646464728,
+      "selection_interval_95": {
+        "lower_95": -0.020232267095659822,
+        "upper_95": -0.014969737348719835
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.01756629985809501,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.4655754020847559,
+      "arm": "stop-a16",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "stop-step005",
+      "conditional_attribution_error": -0.011461946862612753,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.0994994948276072,
+      "family": "crossing-stopping-envelope",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.013156937234975713,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 154,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.024618884097588466,
+      "selection_interval_95": {
+        "lower_95": -0.013932570154822986,
+        "upper_95": -0.009113990195814175
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.011461946862612753,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.29357297039258695,
+      "arm": "stop-a17",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "stop-step005",
+      "conditional_attribution_error": -0.007135724050176134,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.1463042744543325,
+      "family": "crossing-stopping-envelope",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.01717075089754718,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 215,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.024306474947723315,
+      "selection_interval_95": {
+        "lower_95": -0.009039991427510422,
+        "upper_95": -0.005366619479552951
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.007135724050176134,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.6194336631596487,
+      "arm": "stop-a15",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "stop-step010",
+      "conditional_attribution_error": -0.01866623180634177,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.09531910523757109,
+      "family": "crossing-stopping-envelope",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.011468119806271283,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 130,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.030134351612613054,
+      "selection_interval_95": {
+        "lower_95": -0.022425272014341996,
+        "upper_95": -0.015009473436910491
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.018666231806341773,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.3459242979633099,
+      "arm": "stop-a16",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "stop-step010",
+      "conditional_attribution_error": -0.010360048304251891,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.14987280682064663,
+      "family": "crossing-stopping-envelope",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.0195888404128706,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 200,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.02994888871712249,
+      "selection_interval_95": {
+        "lower_95": -0.01344716205309559,
+        "upper_95": -0.007514476610422308
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.010360048304251891,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.2529326934877395,
+      "arm": "stop-a17",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "stop-step010",
+      "conditional_attribution_error": -0.007483694449906694,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.1936378312752831,
+      "family": "crossing-stopping-envelope",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.022103996831566393,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 248,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.029587691281473087,
+      "selection_interval_95": {
+        "lower_95": -0.009917433644067854,
+        "upper_95": -0.005179996082190019
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.007483694449906694,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.5547343801173515,
+      "arm": "stop-a15",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "stop-step010",
+      "conditional_attribution_error": -0.013429482496114958,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.09072226848359205,
+      "family": "crossing-stopping-envelope",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.010779369483230567,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 130,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.024208851979345525,
+      "selection_interval_95": {
+        "lower_95": -0.016036534460605257,
+        "upper_95": -0.010910727962630196
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.013429482496114958,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.30800450624271225,
+      "arm": "stop-a16",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "stop-step010",
+      "conditional_attribution_error": -0.0073863341218719895,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.1445702379929813,
+      "family": "crossing-stopping-envelope",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.016594919308399077,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 200,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.023981253430271066,
+      "selection_interval_95": {
+        "lower_95": -0.00944760615519659,
+        "upper_95": -0.005558973064933693
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.0073863341218719895,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.22082454835779597,
+      "arm": "stop-a17",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "stop-step010",
+      "conditional_attribution_error": -0.005181437097450864,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.1933493517191113,
+      "family": "crossing-stopping-envelope",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.018282607710898627,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 248,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.02346404480834949,
+      "selection_interval_95": {
+        "lower_95": -0.006841593083731602,
+        "upper_95": -0.0036360016654910236
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.005181437097450864,
+      "study": "crossing"
+    },
+    {
+      "absolute_attribution_fraction": 0.035752495884587614,
+      "arm": "ttc-0.45",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "rear-end-step005",
+      "conditional_attribution_error": 0.0002953361219577219,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.24552768657825752,
+      "family": "rear-end-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.008555909674950901,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 241,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.00826057355299318,
+      "selection_interval_95": {
+        "lower_95": 0.00011507690758655935,
+        "upper_95": 0.0004898814295256471
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0002953361219577219,
+      "study": "rear-end"
+    },
+    {
+      "absolute_attribution_fraction": 0.15824753400858813,
+      "arm": "ttc-0.55",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "rear-end-step005",
+      "conditional_attribution_error": 0.001445408367005914,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.12658052567408387,
+      "family": "rear-end-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.01057925285982102,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 177,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.009133844492815107,
+      "selection_interval_95": {
+        "lower_95": 0.0010833697684050798,
+        "upper_95": 0.0018524151691490978
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.001445408367005914,
+      "study": "rear-end"
+    },
+    {
+      "absolute_attribution_fraction": 0.28761283142817035,
+      "arm": "ttc-0.60",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "rear-end-step005",
+      "conditional_attribution_error": 0.0027044405011222745,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.07893509882301027,
+      "family": "rear-end-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.012107499772480594,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 127,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.00940305927135832,
+      "selection_interval_95": {
+        "lower_95": 0.0021537778449880716,
+        "upper_95": 0.003343826873369726
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0027044405011222745,
+      "study": "rear-end"
+    },
+    {
+      "absolute_attribution_fraction": 0.036429742207635674,
+      "arm": "ttc-0.45",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "rear-end-step005",
+      "conditional_attribution_error": 0.0006633523428869192,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.21644263172565162,
+      "family": "rear-end-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.018872439278118665,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 241,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.018209086935231746,
+      "selection_interval_95": {
+        "lower_95": 0.00026290154287190147,
+        "upper_95": 0.0011221951222742856
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0006633523428869192,
+      "study": "rear-end"
+    },
+    {
+      "absolute_attribution_fraction": 0.1657757696997107,
+      "arm": "ttc-0.55",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "rear-end-step005",
+      "conditional_attribution_error": 0.0033100631871033383,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.10781839045561534,
+      "family": "rear-end-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.023277174141250908,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 177,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.01996711095414757,
+      "selection_interval_95": {
+        "lower_95": 0.002470579851907392,
+        "upper_95": 0.004264318567732696
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0033100631871033383,
+      "study": "rear-end"
+    },
+    {
+      "absolute_attribution_fraction": 0.3036412465123433,
+      "arm": "ttc-0.60",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "rear-end-step005",
+      "conditional_attribution_error": 0.006225326400862666,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.06619065278172519,
+      "family": "rear-end-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.02672756867646734,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 127,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.020502242275604675,
+      "selection_interval_95": {
+        "lower_95": 0.004922653998711728,
+        "upper_95": 0.007710770110056135
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.006225326400862666,
+      "study": "rear-end"
+    },
+    {
+      "absolute_attribution_fraction": 0.021022559108036607,
+      "arm": "ttc-0.45",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "rear-end-step010",
+      "conditional_attribution_error": 0.00015757329972711058,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.31045315995394096,
+      "family": "rear-end-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.00765301183874269,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 245,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.00749543853901558,
+      "selection_interval_95": {
+        "lower_95": 7.416444254210393e-06,
+        "upper_95": 0.0003276463380564456
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.00015757329972711058,
+      "study": "rear-end"
+    },
+    {
+      "absolute_attribution_fraction": 0.13704454021114215,
+      "arm": "ttc-0.55",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "rear-end-step010",
+      "conditional_attribution_error": 0.0011909057871928516,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.16091708224649606,
+      "family": "rear-end-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.009880823571280008,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 189,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.008689917784087156,
+      "selection_interval_95": {
+        "lower_95": 0.0008587989044464906,
+        "upper_95": 0.0015569924471542636
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0011909057871928516,
+      "study": "rear-end"
+    },
+    {
+      "absolute_attribution_fraction": 0.22325396909649797,
+      "arm": "ttc-0.60",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "rear-end-step010",
+      "conditional_attribution_error": 0.0020173444199238152,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.10452219206601021,
+      "family": "rear-end-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.011053440969911019,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 143,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.009036096549987204,
+      "selection_interval_95": {
+        "lower_95": 0.001525977586464883,
+        "upper_95": 0.002581288715890492
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0020173444199238152,
+      "study": "rear-end"
+    },
+    {
+      "absolute_attribution_fraction": 0.021237910265643336,
+      "arm": "ttc-0.45",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "rear-end-step010",
+      "conditional_attribution_error": 0.0003523959134864828,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.2804596731370504,
+      "family": "rear-end-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.016945173125496614,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 245,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.01659277721201013,
+      "selection_interval_95": {
+        "lower_95": 1.3519643744798645e-05,
+        "upper_95": 0.0007288662120712112
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0003523959134864828,
+      "study": "rear-end"
+    },
+    {
+      "absolute_attribution_fraction": 0.14278602097476828,
+      "arm": "ttc-0.55",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "rear-end-step010",
+      "conditional_attribution_error": 0.002721990208278721,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.1394925052088582,
+      "family": "rear-end-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.02178541245155087,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 189,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.01906342224327215,
+      "selection_interval_95": {
+        "lower_95": 0.00196183989408552,
+        "upper_95": 0.003577079370072653
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.002721990208278721,
+      "study": "rear-end"
+    },
+    {
+      "absolute_attribution_fraction": 0.234298361549977,
+      "arm": "ttc-0.60",
+      "attribution_interpretation": "naive conditional contrast understates improvement",
+      "cell_id": "rear-end-step010",
+      "conditional_attribution_error": 0.0046294094246627365,
+      "created_mixture_shift": 0.0,
+      "expected_harm_ratio": 0.08917842427505256,
+      "family": "rear-end-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.024388017184603306,
+      "monotonicity_assumed": true,
+      "n_always_collisions": 143,
+      "n_created_collisions": 0,
+      "net_conditional_shift": -0.01975860775994057,
+      "selection_interval_95": {
+        "lower_95": 0.003500231049523012,
+        "upper_95": 0.00590950683728175
+      },
+      "selection_polarity": "positive",
+      "selection_shift": 0.0046294094246627365,
+      "study": "rear-end"
+    },
+    {
+      "absolute_attribution_fraction": 0.2769637049479735,
+      "arm": "ttc-0.80",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "cut-in-v2-step005",
+      "conditional_attribution_error": -0.000227227365233764,
+      "created_mixture_shift": 6.559004118192595e-06,
+      "expected_harm_ratio": 0.43530470719333836,
+      "family": "cut-in-v2-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.0005931955319702135,
+      "monotonicity_assumed": false,
+      "n_always_collisions": 127,
+      "n_created_collisions": 2,
+      "net_conditional_shift": -0.0008204228972039775,
+      "selection_interval_95": {
+        "lower_95": -0.0003116315608103583,
+        "upper_95": -0.00016493379289011915
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.0002337863693519565,
+      "study": "cut-in"
+    },
+    {
+      "absolute_attribution_fraction": 0.6382361844802995,
+      "arm": "ttc-0.90",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "cut-in-v2-step005",
+      "conditional_attribution_error": -0.0005922785702221099,
+      "created_mixture_shift": 1.3612120594152981e-05,
+      "expected_harm_ratio": 0.2452408785211401,
+      "family": "cut-in-v2-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.00033571420835152763,
+      "monotonicity_assumed": false,
+      "n_always_collisions": 77,
+      "n_created_collisions": 2,
+      "net_conditional_shift": -0.0009279927785736375,
+      "selection_interval_95": {
+        "lower_95": -0.000708681734758879,
+        "upper_95": -0.0005088759679313382
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.0006058906908162627,
+      "study": "cut-in"
+    },
+    {
+      "absolute_attribution_fraction": 0.7200652509089007,
+      "arm": "ttc-0.95",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "cut-in-v2-step005",
+      "conditional_attribution_error": -0.0006895247079816303,
+      "created_mixture_shift": 1.8152796306651954e-05,
+      "expected_harm_ratio": 0.1908897742659826,
+      "family": "cut-in-v2-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.0002680617150700019,
+      "monotonicity_assumed": false,
+      "n_always_collisions": 61,
+      "n_created_collisions": 2,
+      "net_conditional_shift": -0.0009575864230516322,
+      "selection_interval_95": {
+        "lower_95": -0.0008115505050767004,
+        "upper_95": -0.0006071295737457351
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.0007076775042882822,
+      "study": "cut-in"
+    },
+    {
+      "absolute_attribution_fraction": 0.27659811226367814,
+      "arm": "ttc-0.80",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "cut-in-v2-step005",
+      "conditional_attribution_error": -0.00040900175717380844,
+      "created_mixture_shift": 1.2206944895468719e-05,
+      "expected_harm_ratio": 0.4256000508860123,
+      "family": "cut-in-v2-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.0010696842462357566,
+      "monotonicity_assumed": false,
+      "n_always_collisions": 127,
+      "n_created_collisions": 2,
+      "net_conditional_shift": -0.001478686003409565,
+      "selection_interval_95": {
+        "lower_95": -0.0005600478251250827,
+        "upper_95": -0.00029887642285271275
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.000421208702069277,
+      "study": "cut-in"
+    },
+    {
+      "absolute_attribution_fraction": 0.6403235016545553,
+      "arm": "ttc-0.90",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "cut-in-v2-step005",
+      "conditional_attribution_error": -0.001070495057379486,
+      "created_mixture_shift": 2.5149570801860936e-05,
+      "expected_harm_ratio": 0.23860526729149303,
+      "family": "cut-in-v2-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.0006013084210394612,
+      "monotonicity_assumed": false,
+      "n_always_collisions": 77,
+      "n_created_collisions": 2,
+      "net_conditional_shift": -0.0016718034784189472,
+      "selection_interval_95": {
+        "lower_95": -0.0012809859294864582,
+        "upper_95": -0.0009248170321081694
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.001095644628181347,
+      "study": "cut-in"
+    },
+    {
+      "absolute_attribution_fraction": 0.7199725054731564,
+      "arm": "ttc-0.95",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "cut-in-v2-step005",
+      "conditional_attribution_error": -0.00124600137836193,
+      "created_mixture_shift": 3.367470670326581e-05,
+      "expected_harm_ratio": 0.1849283306026731,
+      "family": "cut-in-v2-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.00048462217863497843,
+      "monotonicity_assumed": false,
+      "n_always_collisions": 61,
+      "n_created_collisions": 2,
+      "net_conditional_shift": -0.0017306235569969084,
+      "selection_interval_95": {
+        "lower_95": -0.001472413745216385,
+        "upper_95": -0.0010999286179925137
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.0012796760850651958,
+      "study": "cut-in"
+    },
+    {
+      "absolute_attribution_fraction": 0.25914176076680195,
+      "arm": "ttc-0.80",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "cut-in-v2-step010",
+      "conditional_attribution_error": -0.0001821001222047289,
+      "created_mixture_shift": 9.82341934126977e-08,
+      "expected_harm_ratio": 0.520853161470698,
+      "family": "cut-in-v2-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.0005206045351453393,
+      "monotonicity_assumed": false,
+      "n_always_collisions": 138,
+      "n_created_collisions": 3,
+      "net_conditional_shift": -0.0007027046573500682,
+      "selection_interval_95": {
+        "lower_95": -0.0002500541363174569,
+        "upper_95": -0.00012188881584742566
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.00018219835639814164,
+      "study": "cut-in"
+    },
+    {
+      "absolute_attribution_fraction": 0.5559585987190239,
+      "arm": "ttc-0.90",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "cut-in-v2-step010",
+      "conditional_attribution_error": -0.0004840129136389835,
+      "created_mixture_shift": 5.81143029014881e-06,
+      "expected_harm_ratio": 0.3009317621900849,
+      "family": "cut-in-v2-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.0003865787360885153,
+      "monotonicity_assumed": false,
+      "n_always_collisions": 89,
+      "n_created_collisions": 3,
+      "net_conditional_shift": -0.0008705916497274988,
+      "selection_interval_95": {
+        "lower_95": -0.0005913343206702473,
+        "upper_95": -0.00039563888142194934
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.0004898243439291324,
+      "study": "cut-in"
+    },
+    {
+      "absolute_attribution_fraction": 0.7113985723262498,
+      "arm": "ttc-0.95",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "cut-in-v2-step010",
+      "conditional_attribution_error": -0.0006475956902542671,
+      "created_mixture_shift": 9.498249301459167e-06,
+      "expected_harm_ratio": 0.22196419458580713,
+      "family": "cut-in-v2-ttc",
+      "injury_mapping": "mcmurry",
+      "mitigation_shift": -0.0002627177619314051,
+      "monotonicity_assumed": false,
+      "n_always_collisions": 67,
+      "n_created_collisions": 3,
+      "net_conditional_shift": -0.0009103134521856722,
+      "selection_interval_95": {
+        "lower_95": -0.0007646502853964918,
+        "upper_95": -0.0005567316740173509
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.0006570939395557263,
+      "study": "cut-in"
+    },
+    {
+      "absolute_attribution_fraction": 0.25975341543177444,
+      "arm": "ttc-0.80",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "cut-in-v2-step010",
+      "conditional_attribution_error": -0.0003312211877230667,
+      "created_mixture_shift": -3.526524140264456e-07,
+      "expected_harm_ratio": 0.5100073884519236,
+      "family": "cut-in-v2-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.0009439158000716661,
+      "monotonicity_assumed": false,
+      "n_always_collisions": 138,
+      "n_created_collisions": 3,
+      "net_conditional_shift": -0.0012751369877947328,
+      "selection_interval_95": {
+        "lower_95": -0.00045038025555773844,
+        "upper_95": -0.00021938514403952437
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.00033086853530904037,
+      "study": "cut-in"
+    },
+    {
+      "absolute_attribution_fraction": 0.5567346067625359,
+      "arm": "ttc-0.90",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "cut-in-v2-step010",
+      "conditional_attribution_error": -0.000876809613254423,
+      "created_mixture_shift": 9.558063219361623e-06,
+      "expected_harm_ratio": 0.2928137474609394,
+      "family": "cut-in-v2-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.0006981052610932547,
+      "monotonicity_assumed": false,
+      "n_always_collisions": 89,
+      "n_created_collisions": 3,
+      "net_conditional_shift": -0.0015749148743476778,
+      "selection_interval_95": {
+        "lower_95": -0.0010711282079727683,
+        "upper_95": -0.0007146227588401267
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.0008863676764737844,
+      "study": "cut-in"
+    },
+    {
+      "absolute_attribution_fraction": 0.713223755707641,
+      "arm": "ttc-0.95",
+      "attribution_interpretation": "naive conditional contrast overstates improvement",
+      "cell_id": "cut-in-v2-step010",
+      "conditional_attribution_error": -0.0011745352238791773,
+      "created_mixture_shift": 1.591516468109093e-05,
+      "expected_harm_ratio": 0.21550304690970648,
+      "family": "cut-in-v2-ttc",
+      "injury_mapping": "nhtsa",
+      "mitigation_shift": -0.0004722624528384692,
+      "monotonicity_assumed": false,
+      "n_always_collisions": 67,
+      "n_created_collisions": 3,
+      "net_conditional_shift": -0.0016467976767176465,
+      "selection_interval_95": {
+        "lower_95": -0.0013801735494209906,
+        "upper_95": -0.0010081973176853643
+      },
+      "selection_polarity": "negative",
+      "selection_shift": -0.0011904503885602686,
+      "study": "cut-in"
+    }
+  ],
+  "excluded_evidence": {
+    "cut-in-principal-stratum-v1": "invalidated before synthesis because prescribed lateral acceleration was physically implausible"
+  },
+  "selection_polarity_definition": "sign of Cov(Y0, residual collision | baseline collision)",
+  "summary_by_family": {
+    "crossing-stopping-envelope": {
+      "absolute_attribution_fraction_range": [
+        0.22082454835779597,
+        0.7823735815237044
+      ],
+      "created_collision_count_range": [
+        0,
+        0
+      ],
+      "expected_harm_ratio_range": [
+        0.057378275168952754,
+        0.1936378312752831
+      ],
+      "mitigation_shift_range": [
+        -0.022103996831566393,
+        -0.0066347714333080746
+      ],
+      "n_estimates": 12,
+      "negative": 12,
+      "positive": 0,
+      "selection_shift_range": [
+        -0.023852204733286107,
+        -0.005181437097450864
+      ],
+      "uncertain": 0
+    },
+    "crossing-ttc": {
+      "absolute_attribution_fraction_range": [
+        0.06829969161526071,
+        0.5484717975769561
+      ],
+      "created_collision_count_range": [
+        0,
+        0
+      ],
+      "expected_harm_ratio_range": [
+        0.16777717971683545,
+        0.4213590725471154
+      ],
+      "mitigation_shift_range": [
+        -0.04202148002980091,
+        -0.01809385367644266
+      ],
+      "n_estimates": 12,
+      "negative": 0,
+      "positive": 12,
+      "selection_shift_range": [
+        0.0011866647177078103,
+        0.01488409199628555
+      ],
+      "uncertain": 0
+    },
+    "cut-in-v2-ttc": {
+      "absolute_attribution_fraction_range": [
+        0.25914176076680195,
+        0.7200652509089007
+      ],
+      "created_collision_count_range": [
+        2,
+        3
+      ],
+      "expected_harm_ratio_range": [
+        0.1849283306026731,
+        0.520853161470698
+      ],
+      "mitigation_shift_range": [
+        -0.0010696842462357566,
+        -0.0002627177619314051
+      ],
+      "n_estimates": 12,
+      "negative": 12,
+      "positive": 0,
+      "selection_shift_range": [
+        -0.0012796760850651958,
+        -0.00018219835639814164
+      ],
+      "uncertain": 0
+    },
+    "rear-end-ttc": {
+      "absolute_attribution_fraction_range": [
+        0.021022559108036607,
+        0.3036412465123433
+      ],
+      "created_collision_count_range": [
+        0,
+        0
+      ],
+      "expected_harm_ratio_range": [
+        0.06619065278172519,
+        0.31045315995394096
+      ],
+      "mitigation_shift_range": [
+        -0.02672756867646734,
+        -0.00765301183874269
+      ],
+      "n_estimates": 12,
+      "negative": 0,
+      "positive": 12,
+      "selection_shift_range": [
+        0.00015757329972711058,
+        0.006225326400862666
+      ],
+      "uncertain": 0
+    }
+  }
+}

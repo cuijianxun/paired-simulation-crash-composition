@@ -1,0 +1,2425 @@
+{
+  "artifact_type": "frozen_confirmatory_analysis",
+  "cells": [
+    {
+      "analyses": [
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "mcmurry",
+          "intervention_arm": "ttc-0.55",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.03492938339747512,
+                "upper_95": 0.04203633519900843
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.03470675914162505,
+                "upper_95": 0.041786602556681166
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.1366666666666666,
+                "upper_95": -0.06666666666666665
+              },
+              "expected_harm_change": {
+                "lower_95": -0.029049586989351686,
+                "upper_95": -0.023417306090972933
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.29645006885747915,
+                "upper_95": 0.3334375821716456
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.8566666666666667,
+                "upper_95": 0.9266666666666666
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.01100024492017118,
+                "upper_95": 0.012993925912397158
+              },
+              "mitigation_shift": {
+                "lower_95": -0.030725982643329274,
+                "upper_95": -0.024579885284110443
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 257.0,
+                "upper_95": 278.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.027942287188936044,
+                "upper_95": -0.022189472195346876
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.03730808060935198,
+                "upper_95": 0.04487657812272336
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.012450928907070447,
+                "upper_95": 0.014401735453961978
+              },
+              "selection_shift": {
+                "lower_95": 0.0016232171873697934,
+                "upper_95": 0.003700489754441868
+              }
+            },
+            "replicates": 10000,
+            "seed": 20270807
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.038443864027834534,
+            "baseline_expected_harm": 0.0381875716009823,
+            "collision_incidence_change": -0.09999999999999998,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.026197629627066153,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.31397497854007905,
+            "intervention_collision_incidence": 0.8933333333333333,
+            "intervention_expected_harm": 0.01198994197391615,
+            "mitigation_shift": -0.027620782847751556,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 268,
+            "net_conditional_shift": -0.025022287191361233,
+            "residual_baseline_severity": 0.04104235968422486,
+            "residual_intervention_severity": 0.013421576836473301,
+            "selection_shift": 0.0025984956563903233
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "mcmurry",
+          "intervention_arm": "ttc-0.60",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.03497700734248701,
+                "upper_95": 0.04208899488907614
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.03471177387519955,
+                "upper_95": 0.04180982820130613
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.2666666666666667,
+                "upper_95": -0.17333333333333334
+              },
+              "expected_harm_change": {
+                "lower_95": -0.03190857957437101,
+                "upper_95": -0.026004220799604842
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.22648651197269803,
+                "upper_95": 0.26171117463469373
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.7266666666666667,
+                "upper_95": 0.82
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.008386172079949676,
+                "upper_95": 0.010242258561865022
+              },
+              "mitigation_shift": {
+                "lower_95": -0.03650133762888792,
+                "upper_95": -0.029304000897258313
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 218.0,
+                "upper_95": 246.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.02957070984787287,
+                "upper_95": -0.02342969216712924
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.040800106912613876,
+                "upper_95": 0.04908329541571222
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.011084279812100953,
+                "upper_95": 0.012944829171462564
+              },
+              "selection_shift": {
+                "lower_95": 0.004728803283806623,
+                "upper_95": 0.008333814386454405
+              }
+            },
+            "replicates": 10000,
+            "seed": 20270808
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.038443864027834534,
+            "baseline_expected_harm": 0.0381875716009823,
+            "collision_incidence_change": -0.21999999999999997,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.028898543395609967,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.24324741835988845,
+            "intervention_collision_incidence": 0.7733333333333333,
+            "intervention_expected_harm": 0.009289028205372337,
+            "mitigation_shift": -0.032878931509290575,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 232,
+            "net_conditional_shift": -0.02643218962433582,
+            "residual_baseline_severity": 0.04489060591278929,
+            "residual_intervention_severity": 0.012011674403498712,
+            "selection_shift": 0.006446741884954754
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "mcmurry",
+          "intervention_arm": "ttc-0.65",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.03491577622113925,
+                "upper_95": 0.04215215666466696
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.034686084496837785,
+                "upper_95": 0.041877745610944886
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.4866666666666666,
+                "upper_95": -0.37
+              },
+              "expected_harm_change": {
+                "lower_95": -0.03493454396582042,
+                "upper_95": -0.028771795023943426
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.151896940492973,
+                "upper_95": 0.1839252309320557
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.51,
+                "upper_95": 0.6233333333333333
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.005545199394519223,
+                "upper_95": 0.007284866642849048
+              },
+              "mitigation_shift": {
+                "lower_95": -0.04654391029472249,
+                "upper_95": -0.037634931145580114
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 153.0,
+                "upper_95": 187.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.03054096679422207,
+                "upper_95": -0.02386555502253211
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.048441971913438533,
+                "upper_95": 0.05828123287775648
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.010322511481485282,
+                "upper_95": 0.012290988786504541
+              },
+              "selection_shift": {
+                "lower_95": 0.011973253818258556,
+                "upper_95": 0.018020835203985775
+              }
+            },
+            "replicates": 10000,
+            "seed": 20270809
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.038443864027834534,
+            "baseline_expected_harm": 0.0381875716009823,
+            "collision_incidence_change": -0.42666666666666664,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.031780568537534776,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.16777717971683545,
+            "intervention_collision_incidence": 0.5666666666666667,
+            "intervention_expected_harm": 0.00640700306344753,
+            "mitigation_shift": -0.04202148002980091,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 170,
+            "net_conditional_shift": -0.027137388033515362,
+            "residual_baseline_severity": 0.053327956024120084,
+            "residual_intervention_severity": 0.01130647599431917,
+            "selection_shift": 0.01488409199628555
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "nhtsa",
+          "intervention_arm": "ttc-0.55",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.028126055657691437,
+                "upper_95": 0.032911384109034374
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.02791541400510644,
+                "upper_95": 0.03271918378036528
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.13333333333333341,
+                "upper_95": -0.06666666666666665
+              },
+              "expected_harm_change": {
+                "lower_95": -0.02165829022990233,
+                "upper_95": -0.01824688148732554
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.3290242933065932,
+                "upper_95": 0.3543439653806665
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.8566666666666667,
+                "upper_95": 0.9266666666666666
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.009541422442595916,
+                "upper_95": 0.011149922838135831
+              },
+              "mitigation_shift": {
+                "lower_95": -0.02271881245676043,
+                "upper_95": -0.01900702335126117
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 257.0,
+                "upper_95": 278.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.020722123389263228,
+                "upper_95": -0.017199134564531017
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.02993042941955545,
+                "upper_95": 0.03497521096224543
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.010801119005634702,
+                "upper_95": 0.012350723122516356
+              },
+              "selection_shift": {
+                "lower_95": 0.0012155627014641302,
+                "upper_95": 0.0027485636510011092
+              }
+            },
+            "replicates": 10000,
+            "seed": 20270817
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.030489216327756027,
+            "baseline_expected_harm": 0.030285954885570985,
+            "collision_incidence_change": -0.09999999999999998,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.019953480304003342,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.3411639032220279,
+            "intervention_collision_incidence": 0.8933333333333333,
+            "intervention_expected_harm": 0.010332474581567642,
+            "mitigation_shift": -0.020868829225406678,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 268,
+            "net_conditional_shift": -0.0189230134379415,
+            "residual_baseline_severity": 0.0324350321152212,
+            "residual_intervention_severity": 0.011566202889814525,
+            "selection_shift": 0.0019458157874651764
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "nhtsa",
+          "intervention_arm": "ttc-0.60",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.028110862122254977,
+                "upper_95": 0.03295095903424468
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.027906213611030538,
+                "upper_95": 0.03273557111768781
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.2699999999999999,
+                "upper_95": -0.17333333333333334
+              },
+              "expected_harm_change": {
+                "lower_95": -0.024322650490630007,
+                "upper_95": -0.020617373564707487
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.24565938146479674,
+                "upper_95": 0.2714534752082773
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.7266666666666667,
+                "upper_95": 0.82
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.00710484131522055,
+                "upper_95": 0.00855498599907465
+              },
+              "mitigation_shift": {
+                "lower_95": -0.02721558793802717,
+                "upper_95": -0.0228424360499792
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 218.0,
+                "upper_95": 246.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.02233338056528719,
+                "upper_95": -0.018432371218163903
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.03242068775434286,
+                "upper_95": 0.037908324167113414
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.009438634203789292,
+                "upper_95": 0.01080674744625182
+              },
+              "selection_shift": {
+                "lower_95": 0.0034732028293353854,
+                "upper_95": 0.005981829524302184
+              }
+            },
+            "replicates": 10000,
+            "seed": 20270818
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.030489216327756027,
+            "baseline_expected_harm": 0.030285954885570985,
+            "collision_incidence_change": -0.21999999999999997,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.02246022795304385,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.2583945912253707,
+            "intervention_collision_incidence": 0.7733333333333333,
+            "intervention_expected_harm": 0.007825726932527132,
+            "mitigation_shift": -0.02502897142498974,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 232,
+            "net_conditional_shift": -0.02036974184603991,
+            "residual_baseline_severity": 0.03514844590670586,
+            "residual_intervention_severity": 0.010119474481716118,
+            "selection_shift": 0.00465922957894983
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "nhtsa",
+          "intervention_arm": "ttc-0.65",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.028107285529699,
+                "upper_95": 0.03293917415599005
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.027906438755721092,
+                "upper_95": 0.03273354655018365
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.4833333333333333,
+                "upper_95": -0.37
+              },
+              "expected_harm_change": {
+                "lower_95": -0.027012086186733557,
+                "upper_95": -0.02306632995401848
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.15977764754368248,
+                "upper_95": 0.18765187933148292
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.51,
+                "upper_95": 0.6233333333333333
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.004626855787385096,
+                "upper_95": 0.005912049164614807
+              },
+              "mitigation_shift": {
+                "lower_95": -0.03421266980631963,
+                "upper_95": -0.028631085640918656
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 153.0,
+                "upper_95": 187.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.02338850117410233,
+                "upper_95": -0.019084054877444363
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.037529973296447736,
+                "upper_95": 0.04395308278646742
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.008634361213122636,
+                "upper_95": 0.009964351370120954
+              },
+              "selection_shift": {
+                "lower_95": 0.008234337901888026,
+                "upper_95": 0.012395460841215863
+              }
+            },
+            "replicates": 10000,
+            "seed": 20270819
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.030489216327756027,
+            "baseline_expected_harm": 0.030285954885570985,
+            "collision_incidence_change": -0.42666666666666664,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.0250266815958642,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.17365387056732495,
+            "intervention_collision_incidence": 0.5666666666666667,
+            "intervention_expected_harm": 0.005259273289706786,
+            "mitigation_shift": -0.03144308068164205,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 170,
+            "net_conditional_shift": -0.021208145816508758,
+            "residual_baseline_severity": 0.040724151192889316,
+            "residual_intervention_severity": 0.00928107051124727,
+            "selection_shift": 0.010234934865133289
+          }
+        }
+      ],
+      "audit": {
+        "arms": [
+          "none",
+          "ttc-0.55",
+          "ttc-0.60",
+          "ttc-0.65"
+        ],
+        "intervention_created_collisions": 0,
+        "monotonicity_passed": true,
+        "n_pairs": 300,
+        "n_rows": 1200,
+        "passed": true,
+        "seed_max": 20270300,
+        "seed_min": 20270001
+      },
+      "cell_id": "ttc-step005",
+      "sha256": "3327445ed6e61866ccea9b4b5c7d2837b2bcf87d82f6fa2da0fbbbf6f788cce4",
+      "source": "results\\confirmatory\\ttc-step005-300pairs.jsonl"
+    },
+    {
+      "analyses": [
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "mcmurry",
+          "intervention_arm": "ttc-0.55",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.03496301905821955,
+                "upper_95": 0.0421314602942691
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.034737324910149386,
+                "upper_95": 0.04184802276983965
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.08333333333333337,
+                "upper_95": -0.033333333333333326
+              },
+              "expected_harm_change": {
+                "lower_95": -0.026152969521134686,
+                "upper_95": -0.020898598865780393
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.3669246774122667,
+                "upper_95": 0.40475282196933937
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.9066666666666666,
+                "upper_95": 0.9633333333333334
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.013567162276304327,
+                "upper_95": 0.0159250477587834
+              },
+              "mitigation_shift": {
+                "lower_95": -0.027122918488767227,
+                "upper_95": -0.021583422610496696
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 272.0,
+                "upper_95": 289.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.025516487512059843,
+                "upper_95": -0.020134712522239542
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.03641562589818245,
+                "upper_95": 0.04381659113793364
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.014574068536085848,
+                "upper_95": 0.01691488026145809
+              },
+              "selection_shift": {
+                "lower_95": 0.0008565186884453485,
+                "upper_95": 0.002394308963573254
+              }
+            },
+            "replicates": 10000,
+            "seed": 20270907
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.03855966641666277,
+            "baseline_expected_harm": 0.03830260197388502,
+            "collision_incidence_change": -0.05666666666666664,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.023554620418788003,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.38503863432443297,
+            "intervention_collision_incidence": 0.9366666666666666,
+            "intervention_expected_harm": 0.014747981555097019,
+            "mitigation_shift": -0.024372713036450836,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 281,
+            "net_conditional_shift": -0.022814490379192646,
+            "residual_baseline_severity": 0.04011788907392096,
+            "residual_intervention_severity": 0.015745176037470127,
+            "selection_shift": 0.0015582226572581903
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "mcmurry",
+          "intervention_arm": "ttc-0.60",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.03512643718243751,
+                "upper_95": 0.04217261225795439
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.03489882836148249,
+                "upper_95": 0.04192881819017689
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.18666666666666665,
+                "upper_95": -0.10666666666666669
+              },
+              "expected_harm_change": {
+                "lower_95": -0.029866920351291272,
+                "upper_95": -0.024216489905509737
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.27751892885003315,
+                "upper_95": 0.3148172357742023
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.8033333333333333,
+                "upper_95": 0.8866666666666667
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.010319212463419169,
+                "upper_95": 0.012375076637493237
+              },
+              "mitigation_shift": {
+                "lower_95": -0.032512348243688684,
+                "upper_95": -0.026122787057567678
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 241.0,
+                "upper_95": 266.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.028138795729497602,
+                "upper_95": -0.0223452538062446
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.03878674972731324,
+                "upper_95": 0.04659050300410368
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.01236202451425009,
+                "upper_95": 0.01444504974120613
+              },
+              "selection_shift": {
+                "lower_95": 0.0028272723742531506,
+                "upper_95": 0.005503720276913341
+              }
+            },
+            "replicates": 10000,
+            "seed": 20270908
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.03855966641666277,
+            "baseline_expected_harm": 0.03830260197388502,
+            "collision_incidence_change": -0.1466666666666666,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.02699081976876365,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.2953267303572175,
+            "intervention_collision_incidence": 0.8466666666666667,
+            "intervention_expected_harm": 0.011311782205121369,
+            "mitigation_shift": -0.029313747578103413,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 254,
+            "net_conditional_shift": -0.025199293733448556,
+            "residual_baseline_severity": 0.04267412026131763,
+            "residual_intervention_severity": 0.013360372683214215,
+            "selection_shift": 0.004114453844654857
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "mcmurry",
+          "intervention_arm": "ttc-0.65",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.0350653796731837,
+                "upper_95": 0.04208967972756311
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.0348123464149152,
+                "upper_95": 0.0418597493020184
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.3833333333333333,
+                "upper_95": -0.2766666666666667
+              },
+              "expected_harm_change": {
+                "lower_95": -0.033109770096373184,
+                "upper_95": -0.027209902688128357
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.19689108774499658,
+                "upper_95": 0.2316488568822735
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.61,
+                "upper_95": 0.7166666666666667
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.007274766862674203,
+                "upper_95": 0.009143357533507914
+              },
+              "mitigation_shift": {
+                "lower_95": -0.04056800018715593,
+                "upper_95": -0.0326387039782075
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 183.0,
+                "upper_95": 215.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.029317337184400622,
+                "upper_95": -0.023144389170049823
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.04448037076215346,
+                "upper_95": 0.05344687849667008
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.011366056294451393,
+                "upper_95": 0.013353348336540413
+              },
+              "selection_shift": {
+                "lower_95": 0.008030098902113389,
+                "upper_95": 0.012858262928124564
+              }
+            },
+            "replicates": 10000,
+            "seed": 20270909
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.03855966641666277,
+            "baseline_expected_harm": 0.03830260197388502,
+            "collision_incidence_change": -0.32999999999999996,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.03011549542238852,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.21374805181847767,
+            "intervention_collision_incidence": 0.6633333333333333,
+            "intervention_expected_harm": 0.0081871065514965,
+            "mitigation_shift": -0.03657051391489628,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 199,
+            "net_conditional_shift": -0.02621729473098966,
+            "residual_baseline_severity": 0.048912885600569396,
+            "residual_intervention_severity": 0.012342371685673117,
+            "selection_shift": 0.010353219183906623
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "nhtsa",
+          "intervention_arm": "ttc-0.55",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.028169803394748515,
+                "upper_95": 0.033009538595080906
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.027982246855957276,
+                "upper_95": 0.032787781704284084
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.08333333333333337,
+                "upper_95": -0.033333333333333326
+              },
+              "expected_harm_change": {
+                "lower_95": -0.019203951549976013,
+                "upper_95": -0.016012294647866528
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.40740474098336205,
+                "upper_95": 0.43565903616015433
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.9066666666666666,
+                "upper_95": 0.9633333333333334
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.011829287178381363,
+                "upper_95": 0.013773415028621795
+              },
+              "mitigation_shift": {
+                "lower_95": -0.01980681246290339,
+                "upper_95": -0.016440337163493968
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 272.0,
+                "upper_95": 289.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.018571637463305868,
+                "upper_95": -0.015304747017054225
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.029289157434046777,
+                "upper_95": 0.03427500318296717
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.012727715041165643,
+                "upper_95": 0.014635117163482585
+              },
+              "selection_shift": {
+                "lower_95": 0.0006521918535993271,
+                "upper_95": 0.001820770142453791
+              }
+            },
+            "replicates": 10000,
+            "seed": 20270917
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.030565318030183763,
+            "baseline_expected_harm": 0.03036154924331587,
+            "collision_incidence_change": -0.05666666666666664,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.01756843501305872,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.4213590725471154,
+            "intervention_collision_incidence": 0.9366666666666666,
+            "intervention_expected_harm": 0.012793114230257148,
+            "mitigation_shift": -0.01809385367644266,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 281,
+            "net_conditional_shift": -0.01690718895873485,
+            "residual_baseline_severity": 0.03175198274789157,
+            "residual_intervention_severity": 0.013658129071448913,
+            "selection_shift": 0.0011866647177078103
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "nhtsa",
+          "intervention_arm": "ttc-0.60",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.02821280773373828,
+                "upper_95": 0.03299558745135182
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.028002196210241387,
+                "upper_95": 0.032780229962813844
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.18999999999999995,
+                "upper_95": -0.10666666666666669
+              },
+              "expected_harm_change": {
+                "lower_95": -0.02237639591374026,
+                "upper_95": -0.018952227049253895
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.30586777342933075,
+                "upper_95": 0.3342210953229034
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.8033333333333333,
+                "upper_95": 0.8866666666666667
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.008895582172792809,
+                "upper_95": 0.010571040988655982
+              },
+              "mitigation_shift": {
+                "lower_95": -0.02409553131141731,
+                "upper_95": -0.02020024910595119
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 241.0,
+                "upper_95": 266.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.02089680814915172,
+                "upper_95": -0.017313058937156373
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.031054636820963735,
+                "upper_95": 0.03628946096986119
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.010685052208671043,
+                "upper_95": 0.012340309672396192
+              },
+              "selection_shift": {
+                "lower_95": 0.002115782101667219,
+                "upper_95": 0.004059595096194696
+              }
+            },
+            "replicates": 10000,
+            "seed": 20270918
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.030565318030183763,
+            "baseline_expected_harm": 0.03036154924331587,
+            "collision_incidence_change": -0.1466666666666666,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.020642944929755526,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.32009579734143195,
+            "intervention_collision_incidence": 0.8466666666666667,
+            "intervention_expected_harm": 0.009718604313560343,
+            "mitigation_shift": -0.022102257086038607,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 254,
+            "net_conditional_shift": -0.019086651518104614,
+            "residual_baseline_severity": 0.033580923598117755,
+            "residual_intervention_severity": 0.011478666512079147,
+            "selection_shift": 0.0030156055679339926
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "nhtsa",
+          "intervention_arm": "ttc-0.65",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.028189373638043212,
+                "upper_95": 0.03305367105779912
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.02797196164523333,
+                "upper_95": 0.03281871476288182
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.3833333333333333,
+                "upper_95": -0.2733333333333333
+              },
+              "expected_harm_change": {
+                "lower_95": -0.02536018879680101,
+                "upper_95": -0.021559809552935738
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.2130645773992963,
+                "upper_95": 0.24344544025871784
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.61,
+                "upper_95": 0.72
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.006209027166931265,
+                "upper_95": 0.007711300520651926
+              },
+              "mitigation_shift": {
+                "lower_95": -0.02984816010732749,
+                "upper_95": -0.024996283765022182
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 183.0,
+                "upper_95": 216.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.022206410528468456,
+                "upper_95": -0.018123822127600563
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.034911529593443534,
+                "upper_95": 0.040817835650830483
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.00970315276612598,
+                "upper_95": 0.01121717145256619
+              },
+              "selection_shift": {
+                "lower_95": 0.005611616035841541,
+                "upper_95": 0.009061512029176759
+              }
+            },
+            "replicates": 10000,
+            "seed": 20270919
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.030565318030183763,
+            "baseline_expected_harm": 0.03036154924331587,
+            "collision_incidence_change": -0.32999999999999996,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.02343247348012143,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.22821878118488576,
+            "intervention_collision_incidence": 0.6633333333333333,
+            "intervention_expected_harm": 0.006929075763194438,
+            "mitigation_shift": -0.027400289836545463,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 199,
+            "net_conditional_shift": -0.02011947517109667,
+            "residual_baseline_severity": 0.037846132695632556,
+            "residual_intervention_severity": 0.010445842859087093,
+            "selection_shift": 0.007280814665448793
+          }
+        }
+      ],
+      "audit": {
+        "arms": [
+          "none",
+          "ttc-0.55",
+          "ttc-0.60",
+          "ttc-0.65"
+        ],
+        "intervention_created_collisions": 0,
+        "monotonicity_passed": true,
+        "n_pairs": 300,
+        "n_rows": 1200,
+        "passed": true,
+        "seed_max": 20270300,
+        "seed_min": 20270001
+      },
+      "cell_id": "ttc-step010",
+      "sha256": "809752c07c0dd4ffbd5516143e6c6f0e299a541c9c6839349efe7bb908848203",
+      "source": "results\\confirmatory\\ttc-step010-300pairs.jsonl"
+    },
+    {
+      "analyses": [
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "mcmurry",
+          "intervention_arm": "stop-a15",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.034867663483097854,
+                "upper_95": 0.04202170874251141
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.034643200625503044,
+                "upper_95": 0.041735470082308
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.7533333333333333,
+                "upper_95": -0.6499999999999999
+              },
+              "expected_harm_change": {
+                "lower_95": -0.039592785648093404,
+                "upper_95": -0.03206290805695883
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.04581063174021454,
+                "upper_95": 0.07867598524686384
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.24325000000000008,
+                "upper_95": 0.3433333333333333
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.0018213557205976776,
+                "upper_95": 0.002865283192609812
+              },
+              "mitigation_shift": {
+                "lower_95": -0.008690426379400876,
+                "upper_95": -0.004865451308252927
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 72.97500000000002,
+                "upper_95": 103.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.03407385114158509,
+                "upper_95": -0.026826838485948946
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.012410993884582043,
+                "upper_95": 0.017059344506989458
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.006909197990816634,
+                "upper_95": 0.00908078030059741
+              },
+              "selection_shift": {
+                "lower_95": -0.027738826370376873,
+                "upper_95": -0.020073080019962077
+              }
+            },
+            "replicates": 10000,
+            "seed": 20271007
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.038443864027834534,
+            "baseline_expected_harm": 0.0381875716009823,
+            "collision_incidence_change": -0.7,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.035853551161685135,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.06111989690481214,
+            "intervention_collision_incidence": 0.29333333333333333,
+            "intervention_expected_harm": 0.0023340204392971703,
+            "mitigation_shift": -0.0066347714333080746,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 88,
+            "net_conditional_shift": -0.030486976166594182,
+            "residual_baseline_severity": 0.014591659294548427,
+            "residual_intervention_severity": 0.007956887861240353,
+            "selection_shift": -0.023852204733286107
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "mcmurry",
+          "intervention_arm": "stop-a16",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.034922745725256533,
+                "upper_95": 0.04203336019716527
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.03465097599017796,
+                "upper_95": 0.04176551510292185
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.5366666666666666,
+                "upper_95": -0.42333333333333334
+              },
+              "expected_harm_change": {
+                "lower_95": -0.037946777187506664,
+                "upper_95": -0.03039303813177837
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.0866976222739676,
+                "upper_95": 0.12917446134779131
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.45666666666666667,
+                "upper_95": 0.57
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.0034703677919546774,
+                "upper_95": 0.004681232592627689
+              },
+              "mitigation_shift": {
+                "lower_95": -0.01792644583693484,
+                "upper_95": -0.011572204702803984
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 137.0,
+                "upper_95": 171.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.03412821772829639,
+                "upper_95": -0.027053987148978446
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.019291271370092993,
+                "upper_95": 0.025943461436599854
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.007145146075972382,
+                "upper_95": 0.008706588397479944
+              },
+              "selection_shift": {
+                "lower_95": -0.01955389473480126,
+                "upper_95": -0.012451670068356017
+              }
+            },
+            "replicates": 10000,
+            "seed": 20271008
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.038443864027834534,
+            "baseline_expected_harm": 0.0381875716009823,
+            "collision_incidence_change": -0.48,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.03413101547629219,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.10622712978653424,
+            "intervention_collision_incidence": 0.5133333333333333,
+            "intervention_expected_harm": 0.004056556124690116,
+            "mitigation_shift": -0.014614973753195629,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 154,
+            "net_conditional_shift": -0.03054148196674989,
+            "residual_baseline_severity": 0.02251735581428027,
+            "residual_intervention_severity": 0.007902382061084642,
+            "selection_shift": -0.015926508213554263
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "mcmurry",
+          "intervention_arm": "stop-a17",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.035067064533366235,
+                "upper_95": 0.042109090640054275
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.03481508987848415,
+                "upper_95": 0.041820063895764745
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.32666666666666666,
+                "upper_95": -0.22666666666666668
+              },
+              "expected_harm_change": {
+                "lower_95": -0.036206240072414145,
+                "upper_95": -0.028769267279449413
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.1304761587961608,
+                "upper_95": 0.1775174642115548
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.6633333333333333,
+                "upper_95": 0.7666666666666667
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.005209023186547163,
+                "upper_95": 0.006455124775432124
+              },
+              "mitigation_shift": {
+                "lower_95": -0.023836093743531035,
+                "upper_95": -0.01713211093082736
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 199.0,
+                "upper_95": 230.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.033938953750747194,
+                "upper_95": -0.02692899809915736
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.02513952123029216,
+                "upper_95": 0.03205995431906427
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.007475605734954502,
+                "upper_95": 0.008770783214011948
+              },
+              "selection_shift": {
+                "lower_95": -0.012796475007689375,
+                "upper_95": -0.007389692488500059
+              }
+            },
+            "replicates": 10000,
+            "seed": 20271009
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.038443864027834534,
+            "baseline_expected_harm": 0.0381875716009823,
+            "collision_incidence_change": -0.2766666666666666,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.032365120369025634,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.15246979548201745,
+            "intervention_collision_incidence": 0.7166666666666667,
+            "intervention_expected_harm": 0.005822451231956669,
+            "mitigation_shift": -0.020336708260455565,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 215,
+            "net_conditional_shift": -0.030319513471615926,
+            "residual_baseline_severity": 0.028461058816674174,
+            "residual_intervention_severity": 0.008124350556218608,
+            "selection_shift": -0.009982805211160361
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "nhtsa",
+          "intervention_arm": "stop-a15",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.02815760130322664,
+                "upper_95": 0.03292638638829963
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.02796258317964156,
+                "upper_95": 0.03272923180934947
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.75,
+                "upper_95": -0.6466666666666667
+              },
+              "expected_harm_change": {
+                "lower_95": -0.031163746801857788,
+                "upper_95": -0.026039003952800756
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.04407119944199551,
+                "upper_95": 0.0726841034763709
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.24333333333333335,
+                "upper_95": 0.3466666666666667
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.0013959610056946982,
+                "upper_95": 0.002105160985567968
+              },
+              "mitigation_shift": {
+                "lower_95": -0.0087781069660119,
+                "upper_95": -0.005467217122954951
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 73.0,
+                "upper_95": 104.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.02703074623569192,
+                "upper_95": -0.02215101554824548
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.01131652559894257,
+                "upper_95": 0.014781847503286379
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.005322341150282993,
+                "upper_95": 0.006596597855440437
+              },
+              "selection_shift": {
+                "lower_95": -0.020232267095659822,
+                "upper_95": -0.014969737348719835
+              }
+            },
+            "replicates": 10000,
+            "seed": 20271017
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.030489216327756027,
+            "baseline_expected_harm": 0.030285954885570985,
+            "collision_incidence_change": -0.7,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.028548199032392203,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.057378275168952754,
+            "intervention_collision_incidence": 0.29333333333333333,
+            "intervention_expected_harm": 0.001737755853178781,
+            "mitigation_shift": -0.006998748788369719,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 88,
+            "net_conditional_shift": -0.024565048646464728,
+            "residual_baseline_severity": 0.012922916469661018,
+            "residual_intervention_severity": 0.005924167681291299,
+            "selection_shift": -0.01756629985809501
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "nhtsa",
+          "intervention_arm": "stop-a16",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.028133411296452894,
+                "upper_95": 0.03292506535038074
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.02790944456102222,
+                "upper_95": 0.03271729707308203
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.5366666666666666,
+                "upper_95": -0.42333333333333334
+              },
+              "expected_harm_change": {
+                "lower_95": -0.029862648513965768,
+                "upper_95": -0.02468398139061325
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.08284811369219654,
+                "upper_95": 0.11885941740818064
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.45666666666666667,
+                "upper_95": 0.57
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.0026214383363744372,
+                "upper_95": 0.003419786736894101
+              },
+              "mitigation_shift": {
+                "lower_95": -0.015523569957005596,
+                "upper_95": -0.010944871412001156
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 137.0,
+                "upper_95": 171.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.027064093664785197,
+                "upper_95": -0.022233073782870226
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.01677056573055113,
+                "upper_95": 0.02142909321720025
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.00546728116811562,
+                "upper_95": 0.006293835324249998
+              },
+              "selection_shift": {
+                "lower_95": -0.013932570154822986,
+                "upper_95": -0.009113990195814175
+              }
+            },
+            "replicates": 10000,
+            "seed": 20271018
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.030489216327756027,
+            "baseline_expected_harm": 0.030285954885570985,
+            "collision_incidence_change": -0.48,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.02727251767408497,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.0994994948276072,
+            "intervention_collision_incidence": 0.5133333333333333,
+            "intervention_expected_harm": 0.0030134372114860152,
+            "mitigation_shift": -0.013156937234975713,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 154,
+            "net_conditional_shift": -0.024618884097588466,
+            "residual_baseline_severity": 0.019027269465143274,
+            "residual_intervention_severity": 0.005870332230167562,
+            "selection_shift": -0.011461946862612753
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "nhtsa",
+          "intervention_arm": "stop-a17",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.028113706812415998,
+                "upper_95": 0.03292194465797968
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.02790186576014118,
+                "upper_95": 0.032696947835406664
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.32666666666666666,
+                "upper_95": -0.22666666666666668
+              },
+              "expected_harm_change": {
+                "lower_95": -0.028420110364636986,
+                "upper_95": -0.02332798079099351
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.12762422140434482,
+                "upper_95": 0.16740459860410922
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.6666666666666666,
+                "upper_95": 0.7666666666666667
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.004040894430482985,
+                "upper_95": 0.004836055371869561
+              },
+              "mitigation_shift": {
+                "lower_95": -0.01948377074234065,
+                "upper_95": -0.01488004863853431
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 200.0,
+                "upper_95": 230.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.026644305741574517,
+                "upper_95": -0.021968617664426197
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.021016863577513378,
+                "upper_95": 0.025743060268333156
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.005857286880400468,
+                "upper_95": 0.006530499226832586
+              },
+              "selection_shift": {
+                "lower_95": -0.009039991427510422,
+                "upper_95": -0.005366619479552951
+              }
+            },
+            "replicates": 10000,
+            "seed": 20271019
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.030489216327756027,
+            "baseline_expected_harm": 0.030285954885570985,
+            "collision_incidence_change": -0.2766666666666666,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.025854990229880876,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.1463042744543325,
+            "intervention_collision_incidence": 0.7166666666666667,
+            "intervention_expected_harm": 0.00443096465569011,
+            "mitigation_shift": -0.01717075089754718,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 215,
+            "net_conditional_shift": -0.024306474947723315,
+            "residual_baseline_severity": 0.023353492277579893,
+            "residual_intervention_severity": 0.006182741380032711,
+            "selection_shift": -0.007135724050176134
+          }
+        }
+      ],
+      "audit": {
+        "arms": [
+          "none",
+          "stop-a15",
+          "stop-a16",
+          "stop-a17"
+        ],
+        "intervention_created_collisions": 0,
+        "monotonicity_passed": true,
+        "n_pairs": 300,
+        "n_rows": 1200,
+        "passed": true,
+        "seed_max": 20270300,
+        "seed_min": 20270001
+      },
+      "cell_id": "stop-step005",
+      "sha256": "beff07e2fc3c3bdce1c48f79981506b73997c254347586bb7ae5c0f37ea7c727",
+      "source": "results\\confirmatory\\stop-step005-300pairs.jsonl"
+    },
+    {
+      "analyses": [
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "mcmurry",
+          "intervention_arm": "stop-a15",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.03507667231241997,
+                "upper_95": 0.042206014984189674
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.03484280258313537,
+                "upper_95": 0.04194395222658849
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.6166666666666667,
+                "upper_95": -0.5033333333333334
+              },
+              "expected_harm_change": {
+                "lower_95": -0.03846810128224125,
+                "upper_95": -0.03092096605898728
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.07669557943523073,
+                "upper_95": 0.11734829341941773
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.37666666666666665,
+                "upper_95": 0.49
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.0030678856620097875,
+                "upper_95": 0.00427025513675503
+              },
+              "mitigation_shift": {
+                "lower_95": -0.014620453840944231,
+                "upper_95": -0.008747224040687878
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 113.0,
+                "upper_95": 147.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.03373060560397525,
+                "upper_95": -0.02661239707031727
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.016939518712854457,
+                "upper_95": 0.023218327787680737
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.007573108047366905,
+                "upper_95": 0.009318412374179696
+              },
+              "selection_shift": {
+                "lower_95": -0.022425272014341996,
+                "upper_95": -0.015009473436910491
+              }
+            },
+            "replicates": 10000,
+            "seed": 20271107
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.03855966641666277,
+            "baseline_expected_harm": 0.03830260197388502,
+            "collision_incidence_change": -0.5599999999999999,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.034651632225463476,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.09531910523757109,
+            "intervention_collision_incidence": 0.43333333333333335,
+            "intervention_expected_harm": 0.0036509697484215444,
+            "mitigation_shift": -0.011468119806271283,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 130,
+            "net_conditional_shift": -0.030134351612613054,
+            "residual_baseline_severity": 0.019893434610321,
+            "residual_intervention_severity": 0.008425314804049717,
+            "selection_shift": -0.018666231806341773
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "mcmurry",
+          "intervention_arm": "stop-a16",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.03500018374375319,
+                "upper_95": 0.04217839147358082
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.03475527719503856,
+                "upper_95": 0.04193275505361995
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.38,
+                "upper_95": -0.2733333333333333
+              },
+              "expected_harm_change": {
+                "lower_95": -0.03637314572679976,
+                "upper_95": -0.028859000064568315
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.12711223931515994,
+                "upper_95": 0.17511432230728285
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.6133333333333333,
+                "upper_95": 0.72
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.005100834142426358,
+                "upper_95": 0.0064032218142138385
+              },
+              "mitigation_shift": {
+                "lower_95": -0.02299916021107952,
+                "upper_95": -0.01625093871393748
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 184.0,
+                "upper_95": 216.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.033579291872898896,
+                "upper_95": -0.02648812414396271
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.024777021569947263,
+                "upper_95": 0.0317353528400844
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.007934118635103652,
+                "upper_95": 0.009316335780067356
+              },
+              "selection_shift": {
+                "lower_95": -0.01344716205309559,
+                "upper_95": -0.007514476610422308
+              }
+            },
+            "replicates": 10000,
+            "seed": 20271108
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.03855966641666277,
+            "baseline_expected_harm": 0.03830260197388502,
+            "collision_incidence_change": -0.32666666666666666,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.03256208350752483,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.14987280682064663,
+            "intervention_collision_incidence": 0.6666666666666666,
+            "intervention_expected_harm": 0.005740518466360188,
+            "mitigation_shift": -0.0195888404128706,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 200,
+            "net_conditional_shift": -0.02994888871712249,
+            "residual_baseline_severity": 0.028199618112410882,
+            "residual_intervention_severity": 0.008610777699540283,
+            "selection_shift": -0.010360048304251891
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "mcmurry",
+          "intervention_arm": "stop-a17",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.035053783506943076,
+                "upper_95": 0.04218652825604981
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.034809406783241195,
+                "upper_95": 0.041905082077803905
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.20999999999999996,
+                "upper_95": -0.1233333333333334
+              },
+              "expected_harm_change": {
+                "lower_95": -0.03465157913122787,
+                "upper_95": -0.027226473059202724
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.1696742331788667,
+                "upper_95": 0.22199692360428602
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.7833333333333333,
+                "upper_95": 0.87
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.00678932521014314,
+                "upper_95": 0.008072330290477256
+              },
+              "mitigation_shift": {
+                "lower_95": -0.025320421429119777,
+                "upper_95": -0.019042394361630334
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 235.0,
+                "upper_95": 261.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.03312293081239856,
+                "upper_95": -0.02617931263828945
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.027923750068534776,
+                "upper_95": 0.0343982153099454
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.008351207161799292,
+                "upper_95": 0.009609034958232766
+              },
+              "selection_shift": {
+                "lower_95": -0.009917433644067854,
+                "upper_95": -0.005179996082190019
+              }
+            },
+            "replicates": 10000,
+            "seed": 20271109
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.03855966641666277,
+            "baseline_expected_harm": 0.03830260197388502,
+            "collision_incidence_change": -0.16666666666666663,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.030885769195461547,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.1936378312752831,
+            "intervention_collision_incidence": 0.8266666666666667,
+            "intervention_expected_harm": 0.007416832778423473,
+            "mitigation_shift": -0.022103996831566393,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 248,
+            "net_conditional_shift": -0.029587691281473087,
+            "residual_baseline_severity": 0.03107597196675608,
+            "residual_intervention_severity": 0.008971975135189684,
+            "selection_shift": -0.007483694449906694
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "nhtsa",
+          "intervention_arm": "stop-a15",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.028192918988840545,
+                "upper_95": 0.03301425306024368
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.027957950192634102,
+                "upper_95": 0.032818472699541815
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.6166666666666667,
+                "upper_95": -0.5033333333333334
+              },
+              "expected_harm_change": {
+                "lower_95": -0.030230017359926833,
+                "upper_95": -0.024994006670905237
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.07426741149825201,
+                "upper_95": 0.10935985134227647
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.37666666666666665,
+                "upper_95": 0.49
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.002363778823946599,
+                "upper_95": 0.0031685644355479094
+              },
+              "mitigation_shift": {
+                "lower_95": -0.013046319629693812,
+                "upper_95": -0.008687905528478304
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 113.0,
+                "upper_95": 147.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.026651854098591384,
+                "upper_95": -0.02178253960598476
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.014975179426080766,
+                "upper_95": 0.019501855137033154
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.005912428526008363,
+                "upper_95": 0.006833865235082991
+              },
+              "selection_shift": {
+                "lower_95": -0.016036534460605257,
+                "upper_95": -0.010910727962630196
+              }
+            },
+            "replicates": 10000,
+            "seed": 20271117
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.030565318030183763,
+            "baseline_expected_harm": 0.03036154924331587,
+            "collision_incidence_change": -0.5599999999999999,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.027607080621285966,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.09072226848359205,
+            "intervention_collision_incidence": 0.43333333333333335,
+            "intervention_expected_harm": 0.002754468622029903,
+            "mitigation_shift": -0.010779369483230567,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 130,
+            "net_conditional_shift": -0.024208851979345525,
+            "residual_baseline_severity": 0.017135835534068805,
+            "residual_intervention_severity": 0.006356466050838238,
+            "selection_shift": -0.013429482496114958
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "nhtsa",
+          "intervention_arm": "stop-a16",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.028224177920455586,
+                "upper_95": 0.033000322755195315
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.028015457093982725,
+                "upper_95": 0.03280783524617044
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.3800833333333333,
+                "upper_95": -0.2733333333333333
+              },
+              "expected_harm_change": {
+                "lower_95": -0.028607872493436833,
+                "upper_95": -0.02347847373021591
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.12481565491857334,
+                "upper_95": 0.16619264775182394
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.6133333333333333,
+                "upper_95": 0.72
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.0039613882712949315,
+                "upper_95": 0.0048161507819228615
+              },
+              "mitigation_shift": {
+                "lower_95": -0.01897778824703512,
+                "upper_95": -0.014324347357142171
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 184.0,
+                "upper_95": 216.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.026389451222605022,
+                "upper_95": -0.02165567564347994
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.020826306608498504,
+                "upper_95": 0.025592514477324288
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.006234144676205892,
+                "upper_95": 0.006948007498814795
+              },
+              "selection_shift": {
+                "lower_95": -0.00944760615519659,
+                "upper_95": -0.005558973064933693
+              }
+            },
+            "replicates": 10000,
+            "seed": 20271118
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.030565318030183763,
+            "baseline_expected_harm": 0.03036154924331587,
+            "collision_incidence_change": -0.32666666666666666,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.025972172843374074,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.1445702379929813,
+            "intervention_collision_incidence": 0.6666666666666666,
+            "intervention_expected_harm": 0.004389376399941796,
+            "mitigation_shift": -0.016594919308399077,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 200,
+            "net_conditional_shift": -0.023981253430271066,
+            "residual_baseline_severity": 0.023178983908311773,
+            "residual_intervention_severity": 0.006584064599912695,
+            "selection_shift": -0.0073863341218719895
+          }
+        },
+        {
+          "event_severity_aggregation": "maximum two-vehicle occupant probability",
+          "injury_mapping": "nhtsa",
+          "intervention_arm": "stop-a17",
+          "paired_bootstrap": {
+            "attempts": 10000,
+            "interval_type": "percentile 95%",
+            "intervals": {
+              "baseline_collision_incidence": {
+                "lower_95": 0.9833333333333333,
+                "upper_95": 1.0
+              },
+              "baseline_conditional_severity": {
+                "lower_95": 0.028193615337589642,
+                "upper_95": 0.03305030935140688
+              },
+              "baseline_expected_harm": {
+                "lower_95": 0.027992186989260665,
+                "upper_95": 0.032866116439021306
+              },
+              "collision_incidence_change": {
+                "lower_95": -0.21000000000000008,
+                "upper_95": -0.1233333333333334
+              },
+              "expected_harm_change": {
+                "lower_95": -0.027135861729688054,
+                "upper_95": -0.022010952273659335
+              },
+              "expected_harm_ratio": {
+                "lower_95": 0.1718565237485118,
+                "upper_95": 0.2170333596205244
+              },
+              "intervention_collision_incidence": {
+                "lower_95": 0.78,
+                "upper_95": 0.87
+              },
+              "intervention_expected_harm": {
+                "lower_95": 0.005459756452739466,
+                "upper_95": 0.006277507091587813
+              },
+              "mitigation_shift": {
+                "lower_95": -0.02049718418241299,
+                "upper_95": -0.016168064144713556
+              },
+              "n_baseline_collisions": {
+                "lower_95": 295.0,
+                "upper_95": 300.0
+              },
+              "n_exposures": {
+                "lower_95": 300.0,
+                "upper_95": 300.0
+              },
+              "n_residual_collisions": {
+                "lower_95": 234.0,
+                "upper_95": 261.0
+              },
+              "net_conditional_shift": {
+                "lower_95": -0.025905010516423015,
+                "upper_95": -0.02115631985472583
+              },
+              "residual_baseline_severity": {
+                "lower_95": 0.02318633928849818,
+                "upper_95": 0.027670826514464633
+              },
+              "residual_intervention_severity": {
+                "lower_95": 0.006786519656728795,
+                "upper_95": 0.0074265583876745025
+              },
+              "selection_shift": {
+                "lower_95": -0.006841593083731602,
+                "upper_95": -0.0036360016654910236
+              }
+            },
+            "replicates": 10000,
+            "seed": 20271119
+          },
+          "point_estimate": {
+            "baseline_collision_incidence": 0.9933333333333333,
+            "baseline_conditional_severity": 0.030565318030183763,
+            "baseline_expected_harm": 0.03036154924331587,
+            "collision_incidence_change": -0.16666666666666663,
+            "conditional_reversal": false,
+            "expected_harm_change": -0.024491163379932873,
+            "expected_harm_improved": true,
+            "expected_harm_ratio": 0.1933493517191113,
+            "intervention_collision_incidence": 0.8266666666666667,
+            "intervention_expected_harm": 0.005870385863382998,
+            "mitigation_shift": -0.018282607710898627,
+            "n_baseline_collisions": 298,
+            "n_exposures": 300,
+            "n_residual_collisions": 248,
+            "net_conditional_shift": -0.02346404480834949,
+            "residual_baseline_severity": 0.0253838809327329,
+            "residual_intervention_severity": 0.007101273221834271,
+            "selection_shift": -0.005181437097450864
+          }
+        }
+      ],
+      "audit": {
+        "arms": [
+          "none",
+          "stop-a15",
+          "stop-a16",
+          "stop-a17"
+        ],
+        "intervention_created_collisions": 0,
+        "monotonicity_passed": true,
+        "n_pairs": 300,
+        "n_rows": 1200,
+        "passed": true,
+        "seed_max": 20270300,
+        "seed_min": 20270001
+      },
+      "cell_id": "stop-step010",
+      "sha256": "7749482892de9a649484201b43ba95fbf42cf4d455f5be34f286aa407b7efa8c",
+      "source": "results\\confirmatory\\stop-step010-300pairs.jsonl"
+    }
+  ],
+  "confirmatory": true,
+  "extension_triggered": false,
+  "minimum_residual_events_gate": 50,
+  "protocol_id": "crossing-selection-mitigation-v1"
+}
